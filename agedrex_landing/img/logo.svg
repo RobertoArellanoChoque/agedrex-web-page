@@ -1,0 +1,13 @@
+<svg viewBox="0 0 270 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="currentColor" stroke-width="18" stroke-linecap="round">
+    <!-- Bottom arcs (behind) -->
+    <path d="M 48,50 C 48,95 83,95 83,50"/>
+    <path d="M 118,50 C 118,95 153,95 153,50"/>
+    <path d="M 188,50 C 188,95 223,95 223,50"/>
+    <!-- Top arcs (in front) -->
+    <path d="M 13,50 C 13,5 48,5 48,50"/>
+    <path d="M 83,50 C 83,5 118,5 118,50"/>
+    <path d="M 153,50 C 153,5 188,5 188,50"/>
+    <path d="M 223,50 C 223,5 258,5 258,50"/>
+  </g>
+</svg>

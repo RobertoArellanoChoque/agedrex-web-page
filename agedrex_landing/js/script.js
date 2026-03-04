@@ -65,7 +65,7 @@ function initParticles(canvasId, opts) {
 
             ctx.beginPath();
             ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(100, 140, 220, ${opts.dotOpacity})`;
+            ctx.fillStyle = `rgba(160, 185, 240, ${opts.dotOpacity})`;
             ctx.fill();
 
             for (let j = i + 1; j < particles.length; j++) {
@@ -78,7 +78,7 @@ function initParticles(canvasId, opts) {
                     ctx.beginPath();
                     ctx.moveTo(p.x, p.y);
                     ctx.lineTo(p2.x, p2.y);
-                    ctx.strokeStyle = `rgba(100, 140, 220, ${opacity})`;
+                    ctx.strokeStyle = `rgba(160, 185, 240, ${opacity})`;
                     ctx.lineWidth = 0.5;
                     ctx.stroke();
                 }
@@ -126,8 +126,8 @@ function initParticles(canvasId, opts) {
     const CLUSTER_RADIUS = 100;
     const CONNECT_DIST = 150;
     const MOUSE_RADIUS = 200;
-    const DOT_OPACITY = 0.5;
-    const LINE_OPACITY = 0.25;
+    const DOT_OPACITY = 0.4;
+    const LINE_OPACITY = 0.2;
 
     function resize() {
         width = canvas.width = document.body.scrollWidth;
@@ -186,7 +186,7 @@ function initParticles(canvasId, opts) {
             // Draw dot
             ctx.beginPath();
             ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(100, 140, 220, ${DOT_OPACITY})`;
+            ctx.fillStyle = `rgba(160, 185, 240, ${DOT_OPACITY})`;
             ctx.fill();
 
             // Draw connections
@@ -200,7 +200,7 @@ function initParticles(canvasId, opts) {
                     ctx.beginPath();
                     ctx.moveTo(p.x, p.y);
                     ctx.lineTo(p2.x, p2.y);
-                    ctx.strokeStyle = `rgba(100, 140, 220, ${opacity})`;
+                    ctx.strokeStyle = `rgba(160, 185, 240, ${opacity})`;
                     ctx.lineWidth = 0.5;
                     ctx.stroke();
                 }
@@ -248,8 +248,8 @@ initParticles('heroCanvas', {
     maxR: 2,
     connectDist: 150,
     mouseRadius: 200,
-    dotOpacity: 0.5,
-    lineOpacity: 0.25
+    dotOpacity: 0.4,
+    lineOpacity: 0.2
 });
 
 // Intersection Observer for scroll animations
