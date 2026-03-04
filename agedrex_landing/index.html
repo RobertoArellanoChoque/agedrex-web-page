@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agedrex - Agentes de IA para escalar tu operación</title>
+    <meta name="description" content="Transformamos procesos manuales en sistemas inteligentes y medibles. Agentes de IA que trabajan 24/7.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">Agedrex</div>
+        <ul class="nav-links">
+            <li><a href="#soluciones">Soluciones</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li>
+                <a href="https://form.jotform.com/260321033533644" target="_blank" class="cta-button">
+                    Hablemos
+                    <span class="arrow">&rarr;</span>
+                </a>
+            </li>
+        </ul>
+        <div class="mobile-menu-toggle" id="mobileMenuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-content fade-in-up">
+            <h1 class="hero-brand">Agedrex</h1>
+            <p class="hero-tagline">AI Driven Agency</p>
+            <h2 class="hero-headline">Escalá tu operación sin aumentar estructura</h2>
+            <p class="hero-subtitle">Transformamos procesos manuales en sistemas inteligentes y medibles.</p>
+            <a href="https://form.jotform.com/260321033533644" target="_blank" class="hero-cta-button">
+                Agenda una llamada
+                <span class="arrow">&rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <p class="trust-label fade-in">Empresas que confían en nosotros</p>
+        <div class="trust-logos fade-in">
+            <span class="trust-logo-text">Formosa Parking</span>
+            <span class="trust-logo-text">Hoteles Savoia</span>
+            <span class="trust-logo-text">Turbodato</span>
+            <span class="trust-logo-text">Givara</span>
+        </div>
+        <div class="trust-divider"></div>
+        <p class="trust-label fade-in">Tecnologías que implementamos</p>
+        <div class="trust-logos trust-logos-tech fade-in">
+            <div class="trust-logo-img">
+                <img src="img/n8n.png" alt="n8n">
+            </div>
+            <div class="trust-logo-img">
+                <img src="img/google.png" alt="Google">
+            </div>
+            <div class="trust-logo-img">
+                <img src="img/openia.png" alt="OpenAI">
+            </div>
+        </div>
+    </section>
+
+    <!-- El Problema -->
+    <section class="problem-section">
+        <div class="problem-container fade-in-up">
+            <span class="section-tag">La realidad incómoda</span>
+            <h2>Tu negocio crece, pero la operación no escala</h2>
+            <div class="problem-grid">
+                <div class="problem-item">
+                    <span class="problem-icon">01</span>
+                    <p>Tu equipo pierde horas en tareas que podrían automatizarse</p>
+                </div>
+                <div class="problem-item">
+                    <span class="problem-icon">02</span>
+                    <p>Los errores manuales te cuestan clientes y plata</p>
+                </div>
+                <div class="problem-item">
+                    <span class="problem-icon">03</span>
+                    <p>Contratar más gente no resuelve el problema de fondo</p>
+                </div>
+                <div class="problem-item">
+                    <span class="problem-icon">04</span>
+                    <p>No tenés visibilidad real de lo que pasa en tu operación</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cambio de Paradigma -->
+    <section class="paradigm-section">
+        <div class="paradigm-container">
+            <div class="section-header fade-in-up">
+                <span class="section-tag">Cambio de paradigma</span>
+                <h2>De tareas manuales a sistemas inteligentes</h2>
+            </div>
+            <div class="paradigm-grid">
+                <div class="paradigm-card paradigm-before fade-in-up">
+                    <h3>Antes</h3>
+                    <ul>
+                        <li>Personas ejecutando tareas repetitivas</li>
+                        <li>Procesos manuales propensos a errores</li>
+                        <li>Operación limitada al horario laboral</li>
+                        <li>Escalar = contratar más gente</li>
+                        <li>Datos dispersos y sin visibilidad</li>
+                    </ul>
+                </div>
+                <div class="paradigm-card paradigm-after fade-in-up">
+                    <h3>Después</h3>
+                    <ul>
+                        <li>Agentes de IA ejecutando procesos completos</li>
+                        <li>Sistemas autónomos con control de calidad</li>
+                        <li>Operación 24/7 sin interrupciones</li>
+                        <li>Escalar = activar más agentes</li>
+                        <li>Dashboards en tiempo real con métricas claras</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qué es un Agente de IA -->
+    <section class="agent-section">
+        <div class="agent-container">
+            <div class="section-header fade-in-up">
+                <span class="section-tag">Tecnología</span>
+                <h2>Qué es un Agente de IA</h2>
+                <p class="section-subtitle">Un agente de IA no es un chatbot. Es un sistema autónomo que entiende contexto, toma decisiones y ejecuta acciones reales en tus herramientas.</p>
+            </div>
+            <div class="agent-capabilities fade-in-up">
+                <div class="capability-item">
+                    <div class="capability-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                    </div>
+                    <h4>Interpreta contexto</h4>
+                    <p>Entiende emails, documentos y conversaciones para actuar con criterio</p>
+                </div>
+                <div class="capability-item">
+                    <div class="capability-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                    </div>
+                    <h4>Ejecuta tareas</h4>
+                    <p>Opera en tu CRM, email, WhatsApp y cualquier herramienta conectada</p>
+                </div>
+                <div class="capability-item">
+                    <div class="capability-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                    </div>
+                    <h4>Genera reportes</h4>
+                    <p>Crea dashboards y reportes automáticos con datos en tiempo real</p>
+                </div>
+                <div class="capability-item">
+                    <div class="capability-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h4>Responde clientes</h4>
+                    <p>Atiende consultas, califica leads y agenda reuniones automáticamente</p>
+                </div>
+                <div class="capability-item">
+                    <div class="capability-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h4>Trabaja 24/7</h4>
+                    <p>Sin pausas, sin errores por cansancio, sin límites de horario</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soluciones por Área -->
+    <section class="solutions-section" id="soluciones">
+        <div class="solutions-container">
+            <div class="section-header fade-in-up">
+                <h2>Soluciones por área</h2>
+                <p class="section-subtitle">Agentes de IA especializados para cada función de tu empresa</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card fade-in-up">
+                    <img src="img/ventas.jpeg" alt="Ventas" class="solution-bg">
+                    <div class="solution-content">
+                        <div class="solution-category">Ventas</div>
+                        <h3 class="solution-title">De lead a cliente, automáticamente</h3>
+                    </div>
+                    <div class="solution-hover">
+                        <h4>De lead a cliente, automáticamente</h4>
+                        <ul>
+                            <li>CRM actualizado automáticamente con cada interacción</li>
+                            <li>Seguimiento inteligente por email y WhatsApp</li>
+                            <li>Propuestas comerciales generadas con IA en minutos</li>
+                            <li>Dashboards de ventas en tiempo real</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in-up">
+                    <img src="img/ops.jpeg" alt="Operaciones" class="solution-bg">
+                    <div class="solution-content">
+                        <div class="solution-category">Operaciones</div>
+                        <h3 class="solution-title">Operaciones eficientes 24/7</h3>
+                    </div>
+                    <div class="solution-hover">
+                        <h4>Operaciones eficientes 24/7</h4>
+                        <ul>
+                            <li>Tickets clasificados y asignados por IA</li>
+                            <li>Facturas procesadas sin data entry</li>
+                            <li>Onboarding de empleados automatizado</li>
+                            <li>Alertas de anomalías y cuellos de botella</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in-up">
+                    <img src="img/mkt.jpeg" alt="Marketing" class="solution-bg">
+                    <div class="solution-content">
+                        <div class="solution-category">Marketing</div>
+                        <h3 class="solution-title">Automatiza tu estrategia digital</h3>
+                    </div>
+                    <div class="solution-hover">
+                        <h4>Automatiza tu estrategia digital</h4>
+                        <ul>
+                            <li>Lead scoring y nurturing inteligente</li>
+                            <li>Newsletters con contenido curado por IA</li>
+                            <li>A/B testing automatizado</li>
+                            <li>Análisis de sentimiento en menciones</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in-up">
+                    <img src="img/fulfillment.png" alt="Fulfillment" class="solution-bg">
+                    <div class="solution-content">
+                        <div class="solution-category">Fulfillment</div>
+                        <h3 class="solution-title">Fulfillment sin errores</h3>
+                    </div>
+                    <div class="solution-hover">
+                        <h4>Fulfillment sin errores</h4>
+                        <ul>
+                            <li>Gestión inteligente de inventario</li>
+                            <li>Notificaciones automáticas por milestone</li>
+                            <li>Alertas de stock bajo con orden sugerida</li>
+                            <li>Confirmaciones de entrega por WhatsApp</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card solution-card-wide fade-in-up">
+                    <img src="img/team.jpeg" alt="Management" class="solution-bg">
+                    <div class="solution-content">
+                        <div class="solution-category">Management</div>
+                        <h3 class="solution-title">Decisiones basadas en datos, no en intuición</h3>
+                    </div>
+                    <div class="solution-hover">
+                        <h4>Decisiones basadas en datos</h4>
+                        <ul>
+                            <li>Reportes ejecutivos generados automáticamente</li>
+                            <li>KPIs actualizados en tiempo real</li>
+                            <li>Alertas proactivas de desviaciones</li>
+                            <li>Proyecciones basadas en datos históricos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por qué Agedrex -->
+    <section class="why-section">
+        <div class="why-container">
+            <div class="section-header fade-in-up">
+                <h2>Por qué <span style="color: var(--accent)">Agedrex</span></h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-card fade-in-up">
+                    <span class="why-number">01</span>
+                    <h3>Procesos antes que tecnología</h3>
+                    <p>Primero entendemos tu operación. Después automatizamos. No al revés.</p>
+                </div>
+                <div class="why-card fade-in-up">
+                    <span class="why-number">02</span>
+                    <h3>Automatización con impacto medible</h3>
+                    <p>Cada agente tiene KPIs claros. Sabés exactamente el ROI desde el día uno.</p>
+                </div>
+                <div class="why-card fade-in-up">
+                    <span class="why-number">03</span>
+                    <h3>Implementación end-to-end</h3>
+                    <p>Del diagnóstico a la implementación. No te dejamos con un PDF de recomendaciones.</p>
+                </div>
+                <div class="why-card fade-in-up">
+                    <span class="why-number">04</span>
+                    <h3>Sistemas preparados para escalar</h3>
+                    <p>Arquitectura modular. Empezás con un agente, escalás a una operación completa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impacto Medible -->
+    <section class="metrics-section">
+        <div class="metrics-container">
+            <div class="section-header fade-in-up">
+                <h2>Impacto medible</h2>
+                <p class="section-subtitle">Resultados reales en empresas reales</p>
+            </div>
+            <div class="metrics-grid fade-in-up">
+                <div class="metric-card">
+                    <div class="metric-value">24/7</div>
+                    <div class="metric-label">Ejecución autónoma por agentes</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">x3</div>
+                    <div class="metric-label">Capacidad operativa sin crecer equipo</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">+40%</div>
+                    <div class="metric-label">Productividad por empleado</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0</div>
+                    <div class="metric-label">Tareas repetitivas</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo Trabajamos -->
+    <section class="process-section" id="proceso">
+        <div class="process-container">
+            <div class="section-header fade-in-up">
+                <h2>Cómo trabajamos</h2>
+                <p class="section-subtitle">Un proceso claro de 5 pasos para transformar tu operación</p>
+            </div>
+            <div class="process-timeline fade-in-up">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Diagnóstico</h3>
+                        <p>Mapeamos tus procesos, identificamos cuellos de botella y definimos prioridades de automatización.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Diseño</h3>
+                        <p>Diseñamos la arquitectura de agentes, definimos KPIs y creamos el roadmap de implementación.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Implementación</h3>
+                        <p>Construimos, integramos y testeamos los agentes en tu entorno real con datos reales.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Medición</h3>
+                        <p>Monitoreamos performance, medimos impacto contra KPIs y ajustamos para optimizar resultados.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Escalado</h3>
+                        <p>Expandimos la solución a nuevas áreas y procesos. Más agentes, más impacto, misma estructura.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="faq-container">
+            <div class="section-header fade-in-up">
+                <span class="section-tag">FAQs</span>
+                <h2>Preguntas frecuentes</h2>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <div class="faq-question">
+                    ¿Cómo empezamos a trabajar?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Comenzamos con un Discovery (1-2 semanas) donde mapeamos tus procesos, identificamos oportunidades de automatización y diseñamos la solución. Entregamos un diagnóstico completo con roadmap, KPIs esperados y presupuesto transparente antes de cualquier implementación.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <div class="faq-question">
+                    ¿Qué es un agente de IA y cómo funciona?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Un agente de IA es un sistema autónomo que interpreta contexto, toma decisiones y ejecuta acciones en tus herramientas (CRM, email, WhatsApp, etc.). No es un chatbot: es un empleado digital que trabaja 24/7, sin errores por cansancio, y que mejora con el tiempo.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <div class="faq-question">
+                    ¿Cuánto tiempo toma ver resultados?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>El Discovery toma 1-2 semanas. La implementación del primer agente, entre 2 y 4 semanas. En general, nuestros clientes ven impacto medible en el primer mes de operación. Trabajamos de forma ágil con validación constante.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <div class="faq-question">
+                    ¿Funciona para mi industria o tamaño de empresa?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Trabajamos con empresas de más de 20 empleados que tienen procesos repetitivos y quieren escalar sin aumentar estructura. Somos agnósticos en industria: lo que importa es que tengas procesos claros que se beneficien de automatización. En el Discovery determinamos si somos el fit correcto.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in-up">
+                <div class="faq-question">
+                    ¿Qué pasa después de la implementación?
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Ofrecemos un modelo de suscripción mensual que incluye monitoreo, optimización y escalado de agentes. También capacitamos a tu equipo para que entienda como funcionan los sistemas. No dependes de nosotros para operar, pero estamos ahí para crecer juntos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta-section" id="contact">
+        <div class="cta-container fade-in-up">
+            <h2>La IA es el <span style="color: var(--accent)">presente</span>. Tu empresa está adentro o mirando desde afuera?</h2>
+            <p class="cta-description">Agenda una llamada y descubrí cómo los agentes de IA pueden transformar tu operación.</p>
+            <a href="https://form.jotform.com/260321033533644" target="_blank" class="hero-cta-button cta-main-button">
+                Agenda tu llamada
+                <span class="arrow">&rarr;</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 class="footer-logo">Agedrex</h3>
+                <p>AI Driven Agency</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>Buenos Aires, Argentina</p>
+                <p>contacto@agedrex.com.ar</p>
+                <a href="https://www.agedrex.com.ar" class="footer-link">www.agedrex.com.ar</a>
+            </div>
+            <div class="footer-section">
+                <h3>Empezá hoy</h3>
+                <a href="https://form.jotform.com/260321033533644" target="_blank" class="cta-button footer-cta">
+                    Hablemos &rarr;
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy;2026 Agedrex. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
