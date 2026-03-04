@@ -65,7 +65,7 @@ function initParticles(canvasId, opts) {
 
             ctx.beginPath();
             ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(200, 210, 225, ${opts.dotOpacity})`;
+            ctx.fillStyle = `rgba(100, 140, 220, ${opts.dotOpacity})`;
             ctx.fill();
 
             for (let j = i + 1; j < particles.length; j++) {
@@ -78,7 +78,7 @@ function initParticles(canvasId, opts) {
                     ctx.beginPath();
                     ctx.moveTo(p.x, p.y);
                     ctx.lineTo(p2.x, p2.y);
-                    ctx.strokeStyle = `rgba(200, 210, 225, ${opacity})`;
+                    ctx.strokeStyle = `rgba(100, 140, 220, ${opacity})`;
                     ctx.lineWidth = 0.5;
                     ctx.stroke();
                 }
@@ -112,6 +112,132 @@ function initParticles(canvasId, opts) {
     resize();
     draw();
 }
+
+// Background particles — scroll with page, distributed across full height
+(function () {
+    const canvas = document.getElementById('bgCanvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+
+    let width, height, particles;
+    const mouse = { x: -9999, y: -9999 };
+    const CLUSTER_COUNT = 13;
+    const PARTICLES_PER_CLUSTER = 5;
+    const CLUSTER_RADIUS = 100;
+    const CONNECT_DIST = 150;
+    const MOUSE_RADIUS = 200;
+    const DOT_OPACITY = 0.5;
+    const LINE_OPACITY = 0.25;
+
+    function resize() {
+        width = canvas.width = document.body.scrollWidth;
+        height = canvas.height = document.body.scrollHeight;
+    }
+
+    function createParticles() {
+        particles = [];
+        for (let c = 0; c < CLUSTER_COUNT; c++) {
+            const cx = Math.random() * width;
+            const cy = Math.random() * height;
+            for (let i = 0; i < PARTICLES_PER_CLUSTER; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const dist = Math.random() * CLUSTER_RADIUS;
+                const x = cx + Math.cos(angle) * dist;
+                const y = cy + Math.sin(angle) * dist;
+                particles.push({
+                    x, y,
+                    vx: 0,
+                    vy: 0,
+                    baseX: x,
+                    baseY: y,
+                    r: Math.random() * 2 + 1
+                });
+            }
+        }
+    }
+
+    function draw() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+
+            // Mouse repulsion
+            const dx = p.x - mouse.x;
+            const dy = p.y - mouse.y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < MOUSE_RADIUS && dist > 0) {
+                const force = (MOUSE_RADIUS - dist) / MOUSE_RADIUS;
+                p.vx += (dx / dist) * force * 0.5;
+                p.vy += (dy / dist) * force * 0.5;
+            }
+
+            // Spring back to base position gently
+            p.vx += (p.baseX - p.x) * 0.01;
+            p.vy += (p.baseY - p.y) * 0.01;
+
+            // Damping
+            p.vx *= 0.95;
+            p.vy *= 0.95;
+
+            p.x += p.vx;
+            p.y += p.vy;
+
+            // Draw dot
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(100, 140, 220, ${DOT_OPACITY})`;
+            ctx.fill();
+
+            // Draw connections
+            for (let j = i + 1; j < particles.length; j++) {
+                const p2 = particles[j];
+                const cdx = p.x - p2.x;
+                const cdy = p.y - p2.y;
+                const cdist = Math.sqrt(cdx * cdx + cdy * cdy);
+                if (cdist < CONNECT_DIST) {
+                    const opacity = (1 - cdist / CONNECT_DIST) * LINE_OPACITY;
+                    ctx.beginPath();
+                    ctx.moveTo(p.x, p.y);
+                    ctx.lineTo(p2.x, p2.y);
+                    ctx.strokeStyle = `rgba(100, 140, 220, ${opacity})`;
+                    ctx.lineWidth = 0.5;
+                    ctx.stroke();
+                }
+            }
+        }
+
+        requestAnimationFrame(draw);
+    }
+
+    // Mouse tracking — convert to page coordinates
+    document.addEventListener('mousemove', (e) => {
+        mouse.x = e.pageX;
+        mouse.y = e.pageY;
+    });
+
+    document.addEventListener('mouseleave', () => {
+        mouse.x = -9999;
+        mouse.y = -9999;
+    });
+
+    // Resize when page height changes
+    let lastHeight = 0;
+    function checkResize() {
+        const newHeight = document.body.scrollHeight;
+        if (newHeight !== lastHeight || document.body.scrollWidth !== width) {
+            resize();
+            createParticles();
+            lastHeight = newHeight;
+        }
+    }
+
+    window.addEventListener('resize', checkResize);
+    // Initial
+    resize();
+    createParticles();
+    draw();
+})();
 
 // Hero particles
 initParticles('heroCanvas', {
