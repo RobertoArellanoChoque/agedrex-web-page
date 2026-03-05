@@ -613,12 +613,12 @@ nav.scrolled {
     height: 100%;
     object-fit: cover;
     transition: transform 0.4s ease, filter 0.4s ease;
-    filter: brightness(0.4);
+    filter: brightness(0.8);
 }
 
 .solution-card:hover .solution-bg {
     transform: scale(1.03);
-    filter: brightness(0.25);
+    filter: brightness(0.4);
 }
 
 .solution-content {
@@ -679,7 +679,7 @@ nav.scrolled {
 }
 
 .solution-card.active .solution-bg {
-    filter: brightness(0.25);
+    filter: brightness(0.4);
 }
 
 .solution-hover h4 {
@@ -1209,7 +1209,7 @@ footer {
 
     .solution-card:hover .solution-bg {
         transform: none;
-        filter: brightness(0.4);
+        filter: brightness(0.8);
     }
 
     .solution-card:hover .solution-content {
